@@ -1,3 +1,5 @@
+[🏠 Home](https://github.com/boostcamp-2020/IssueTracker-06/wiki)
+
 <details><summary>📆 Planning</summary>
 
 - [Web Backend](_)
