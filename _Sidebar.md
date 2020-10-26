@@ -12,6 +12,8 @@
 
 <details><summary>👨‍💻 Daily Scrum</summary>
 
+- [201026-scrum](https://github.com/boostcamp-2020/IssueTracker-06/wiki/201026-scrum)
+
 </details>
 
 <details><summary>📚 Ground Rule</summary>
