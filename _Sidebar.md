@@ -2,13 +2,7 @@
 
 <details><summary>📆 Planning</summary>
 
-- [Web Backend](_)
-
-- [Web Frontend](_)
-
-- [IOS Frontend](_)
-
-- [API Document](_)
+- [📰 Team Develop Schedule](https://docs.google.com/spreadsheets/d/1Lc_6DHLNzZgxQMI99T1LvaeCJdl8z8D6ak8qfG0_a0U/edit#gid=0)
 
 </details>
 
