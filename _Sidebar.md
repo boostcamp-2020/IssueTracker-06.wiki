@@ -16,6 +16,8 @@
 
 - [201026-scrum](https://github.com/boostcamp-2020/IssueTracker-06/wiki/201026-scrum)
 
+- [201027-scrum](https://github.com/boostcamp-2020/IssueTracker-06/wiki/201027-scrum)
+
 </details>
 
 <details><summary>📚 Ground Rule</summary>
