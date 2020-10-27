@@ -26,7 +26,7 @@
 
 - [GitHub Rule](_)
 
-- [Commit Convention](https://github.com/boostcamp-2020/IssueTracker-06/wiki/Commit-Convention)
+- [Commit Convention](https://github.com/boostcamp-2020/IssueTracker-06/wiki/%E2%9C%8B-Commit-Convention)
 
 - [Coding Convention](https://github.com/boostcamp-2020/IssueTracker-06/wiki/%F0%9F%91%A9%E2%80%8D%F0%9F%92%BB-Coding-Convention)
 
