@@ -8,7 +8,9 @@
 
 </details>
 
-<details><summary>👨‍💻 Daily Scrum</summary>
+### 👨‍💻 Agile Process
+
+<details><summary> 1주차 Daily Scrum</summary>
 
 - [201026-scrum](https://github.com/boostcamp-2020/IssueTracker-06/wiki/201026-scrum)
 
@@ -16,7 +18,7 @@
 
 </details>
 
-<details><summary>📚 Ground Rule</summary>
+### 📚 Ground Rule
 
 - [Team Rule](https://github.com/boostcamp-2020/IssueTracker-06/wiki/%F0%9F%93%95-Team-Rule)
 
@@ -25,8 +27,6 @@
 - [Commit Convention](https://github.com/boostcamp-2020/IssueTracker-06/wiki/%E2%9C%8B-Commit-Convention)
 
 - [Coding Convention](https://github.com/boostcamp-2020/IssueTracker-06/wiki/%F0%9F%91%A9%E2%80%8D%F0%9F%92%BB-Coding-Convention)
-
-</details>
 
 [📦 DataBase](https://github.com/boostcamp-2020/IssueTracker-06/wiki/DataBase)
 
