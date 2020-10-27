@@ -1,4 +1,5 @@
 ### [🏠 Home](https://github.com/boostcamp-2020/IssueTracker-06/wiki)
+
 ### 📆 Planning
 
 - [📰 Team Develop Schedule](https://docs.google.com/spreadsheets/d/1Lc_6DHLNzZgxQMI99T1LvaeCJdl8z8D6ak8qfG0_a0U/edit#gid=0)
@@ -23,7 +24,7 @@
 
 - [Team Rule](https://github.com/boostcamp-2020/IssueTracker-06/wiki/%F0%9F%93%95-Team-Rule)
 
-- [GitHub Rule](_)
+- [GitHub Rule](https://github.com/boostcamp-2020/IssueTracker-06/wiki/Github-Rule)
 
 - [Commit Convention](https://github.com/boostcamp-2020/IssueTracker-06/wiki/%E2%9C%8B-Commit-Convention)
 
