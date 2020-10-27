@@ -4,7 +4,7 @@
 
 - [📰 Team Develop Schedule](https://docs.google.com/spreadsheets/d/1Lc_6DHLNzZgxQMI99T1LvaeCJdl8z8D6ak8qfG0_a0U/edit#gid=0)
 
-- [📕 API Document](_)
+- [📕 API Document](https://github.com/boostcamp-2020/IssueTracker-06/wiki/API-Document)
 
 </details>
 
