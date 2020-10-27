@@ -5,6 +5,10 @@
 | -------- | -------- | -------- | ------- | ------- |
 | **김** 김은빈은<br/>**은** 은제나<br/>**빈** 빈나는 개발짜!🌟 |  | **조** 조금씩 조금씩<br/>**찬** 찬찬히<br/>**영** 영차영차 🏃‍♂️<br/> | | |
 
+## Planning
+6조팀은
+[기획서](https://docs.google.com/spreadsheets/d/1Lc_6DHLNzZgxQMI99T1LvaeCJdl8z8D6ak8qfG0_a0U/edit#gid=0)를 기반으로 업무 분담 및 협업합니다.
+
 ## Daily Scrum Calendar
 
 저희 6조팀은 애자일한 개발환경을 추구하고있습니다.
@@ -18,3 +22,4 @@
 |       | [26](https://github.com/boostcamp-2020/IssueTracker-06/wiki/201026-scrum) | [27](https://github.com/boostcamp-2020/IssueTracker-06/wiki/201027-scrum) | [28]() | [29]() | [30]() | [31]() |
 | [1]() | [2]()  | [3]()  | [4]()  | [5]()  | [6]()  | [7]()  |
 | [8]() | [9]()  | [10]() | [11]() | [12]() |        |        |
+
