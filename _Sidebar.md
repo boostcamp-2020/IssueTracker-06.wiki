@@ -22,7 +22,7 @@
 
 <details><summary>📚 Ground Rule</summary>
 
-- [Team Rule](https://github.com/boostcamp-2020/IssueTracker-06/wiki/%E3%85%87%E3%85%87)
+- [Team Rule](https://github.com/boostcamp-2020/IssueTracker-06/wiki/%F0%9F%93%95-Team-Rule)
 
 - [GitHub Rule](_)
 
