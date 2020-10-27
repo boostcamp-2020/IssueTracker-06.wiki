@@ -1,5 +1,13 @@
 ![캡처](https://user-images.githubusercontent.com/49899406/97258182-37ab5d00-185b-11eb-919b-975bf52e5b88.PNG)
 
+### 테이블 설명
+
+- users: 사용자 정보 테이블
+- issues: 이슈트래커 이슈 정보 테이블
+- labels: 이슈의 특징을 나타내는 레이블 테이블
+- milestones: 이슈의 진행도를 나타내는 마일스톤 테이블
+- comments: 이슈 댓글 정보 테이블
+
 ```
 Table users as U {
   id int [pk, increment] // auto-increment
