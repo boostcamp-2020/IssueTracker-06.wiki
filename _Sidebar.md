@@ -34,4 +34,4 @@
 
 [📦 DataBase](_)
 
-[💌마음의 편지함💌](_)
+[💌마음의 편지함💌](https://github.com/boostcamp-2020/IssueTracker-06/wiki/%EB%A7%88%EC%9D%8C%EC%9D%98-%ED%8E%B8%EC%A7%80%ED%95%A8)
