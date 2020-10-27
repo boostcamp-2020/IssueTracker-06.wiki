@@ -8,7 +8,7 @@
 - milestones: 이슈의 진행도를 나타내는 마일스톤 테이블
 - comments: 이슈 댓글 정보 테이블
 
-```
+```sql
 Table users as U {
   id int [pk, increment] // auto-increment
   user_id varchar
