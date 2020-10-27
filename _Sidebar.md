@@ -28,7 +28,7 @@
 
 - [Commit Convention](https://github.com/boostcamp-2020/IssueTracker-06/wiki/Commit-Convention)
 
-- [Coding Convention](https://github.com/boostcamp-2020/IssueTracker-06/wiki/%EC%BD%94%EB%94%A9-%EC%BB%A8%EB%B2%A4%EC%85%98)
+- [Coding Convention](https://github.com/boostcamp-2020/IssueTracker-06/wiki/%F0%9F%91%A9%E2%80%8D%F0%9F%92%BB-Coding-Convention)
 
 </details>
 
