@@ -5,6 +5,8 @@
 
 - [📕 API Document](https://github.com/boostcamp-2020/IssueTracker-06/wiki/API-Document)
 
+- [📦 DataBase](https://github.com/boostcamp-2020/IssueTracker-06/wiki/DataBase)
+
 </details>
 
 ### 👨‍💻 Agile Process
@@ -26,7 +28,5 @@
 - [Commit Convention](https://github.com/boostcamp-2020/IssueTracker-06/wiki/%E2%9C%8B-Commit-Convention)
 
 - [Coding Convention](https://github.com/boostcamp-2020/IssueTracker-06/wiki/%F0%9F%91%A9%E2%80%8D%F0%9F%92%BB-Coding-Convention)
-
-[📦 DataBase](https://github.com/boostcamp-2020/IssueTracker-06/wiki/DataBase)
 
 [💌 마음의 편지함 💌](https://github.com/boostcamp-2020/IssueTracker-06/wiki/%EB%A7%88%EC%9D%8C%EC%9D%98-%ED%8E%B8%EC%A7%80%ED%95%A8)
