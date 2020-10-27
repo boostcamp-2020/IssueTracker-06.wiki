@@ -1,6 +1,5 @@
-[🏠 Home](https://github.com/boostcamp-2020/IssueTracker-06/wiki)
-
-<details><summary>📆 Planning</summary>
+### [🏠 Home](https://github.com/boostcamp-2020/IssueTracker-06/wiki)
+### 📆 Planning
 
 - [📰 Team Develop Schedule](https://docs.google.com/spreadsheets/d/1Lc_6DHLNzZgxQMI99T1LvaeCJdl8z8D6ak8qfG0_a0U/edit#gid=0)
 
