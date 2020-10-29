@@ -24,6 +24,18 @@
 
 </details>
 
+<details><summary> 1주차 개발 일지</summary>
+
+- [201026-개발 일지](_)
+
+- [201027-개발 일지](_)
+
+- [201028-개발 일지](_)
+
+- [201029-개발 일지](_)
+
+</details>
+
 ### 📚 Ground Rule
 
 - [Team Rule](https://github.com/boostcamp-2020/IssueTracker-06/wiki/%F0%9F%93%95-Team-Rule)
