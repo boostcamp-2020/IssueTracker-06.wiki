@@ -24,12 +24,6 @@
 
 </details>
 
-<details><summary> ✍개발 일지</summary>
-
-- [201029-scrum](_)
-
-</details>
-
 ### 📚 Ground Rule
 
 - [Team Rule](https://github.com/boostcamp-2020/IssueTracker-06/wiki/%F0%9F%93%95-Team-Rule)
