@@ -6,7 +6,7 @@
 
 - [📕 API Document](https://github.com/boostcamp-2020/IssueTracker-06/wiki/API-Document)
 
-- [📁 Directory Structure]()
+- [📁 Directory Structure](https://github.com/boostcamp-2020/IssueTracker-06/wiki/%F0%9F%93%81-Directory-Structure)
 
 - [📦 DataBase](https://github.com/boostcamp-2020/IssueTracker-06/wiki/DataBase)
 
