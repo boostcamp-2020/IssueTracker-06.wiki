@@ -14,17 +14,17 @@
 
 <details><summary> 1주차 Daily Scrum</summary>
 
+- [201026-scrum](https://github.com/boostcamp-2020/IssueTracker-06/wiki/201026-scrum)
+
+- [201027-scrum](https://github.com/boostcamp-2020/IssueTracker-06/wiki/201027-scrum)
+
+- [201028-scrum](https://github.com/boostcamp-2020/IssueTracker-06/wiki/201028-scrum)
+
 - [201029-scrum](https://github.com/boostcamp-2020/IssueTracker-06/wiki/201029-scrum)
 
 </details>
 
 <details><summary> ✍개발 일지</summary>
-
-- [201026-scrum](_)
-
-- [201027-scrum](_)
-
-- [201028-scrum](_)
 
 - [201029-scrum](_)
 
