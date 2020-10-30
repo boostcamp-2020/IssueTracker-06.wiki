@@ -4,7 +4,7 @@
 
 - [📰 Team Develop Schedule](https://docs.google.com/spreadsheets/d/1Lc_6DHLNzZgxQMI99T1LvaeCJdl8z8D6ak8qfG0_a0U/edit#gid=0)
 
-- [📕 API Document](https://github.com/boostcamp-2020/IssueTracker-06/wiki/API-Document)
+- [📕 API Document](https://documenter.getpostman.com/view/12751643/TVYKZbDy)
 
 - [📁 Directory Structure](https://github.com/boostcamp-2020/IssueTracker-06/wiki/%F0%9F%93%81-Directory-Structure)
 
