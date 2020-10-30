@@ -38,12 +38,17 @@
 
 </details>
 
-<details><summary> 피어세션 </summary>
+<details><summary> 주차별 피어세션 </summary>
 
 - [1주차 피어세션](https://github.com/boostcamp-2020/IssueTracker-06/wiki/1%EC%A3%BC%EC%B0%A8-%ED%94%BC%EC%96%B4%EC%84%B8%EC%85%98)
 
 </details>
 
+<details><summary> 주차별 회고 </summary>
+
+- [1주차 회고](https://github.com/boostcamp-2020/IssueTracker-06/wiki/1%EC%A3%BC%EC%B0%A8-%ED%9A%8C%EA%B3%A0)
+
+</details>
 
 ### 📚 Ground Rule
 
