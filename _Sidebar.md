@@ -44,6 +44,8 @@
 
 - [201029-개발 일지](https://github.com/boostcamp-2020/IssueTracker-06/wiki/201029-%EA%B0%9C%EB%B0%9C-%EC%9D%BC%EC%A7%80)
 
+- [201030-개발 일지](https://github.com/boostcamp-2020/IssueTracker-06/wiki/201030-%EA%B0%9C%EB%B0%9C-%EC%9D%BC%EC%A7%80)
+
 </details>
 
 <details><summary> 주차별 피어세션 </summary>
