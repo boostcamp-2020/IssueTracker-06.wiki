@@ -20,6 +20,6 @@
 | 일    |   월   | 화     | 수     |   목   | 금     |   토   |
 | ----- |:------:| ------ | ------ |:------:| ------ |:------:|
 |       | [26](https://github.com/boostcamp-2020/IssueTracker-06/wiki/201026-scrum) | [27](https://github.com/boostcamp-2020/IssueTracker-06/wiki/201027-scrum) | [28](https://github.com/boostcamp-2020/IssueTracker-06/wiki/201028-scrum) | [29](https://github.com/boostcamp-2020/IssueTracker-06/wiki/201029-scrum) | [30](https://github.com/boostcamp-2020/IssueTracker-06/wiki/201030-scrum) | [31]() |
-| [1]() | [2]()  | [3]()  | [4]()  | [5]()  | [6]()  | [7]()  |
+| [1]() | [2](https://github.com/boostcamp-2020/IssueTracker-06/wiki/201102-scrum)  | [3]()  | [4]()  | [5]()  | [6]()  | [7]()  |
 | [8]() | [9]()  | [10]() | [11]() | [12]() |        |        |
 
