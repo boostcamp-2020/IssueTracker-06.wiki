@@ -24,6 +24,8 @@
 
 - [201029-scrum](https://github.com/boostcamp-2020/IssueTracker-06/wiki/201029-scrum)
 
+- [201030-scrum](https://github.com/boostcamp-2020/IssueTracker-06/wiki/201030-scrum)
+
 </details>
 
 <details><summary> 1주차 개발 일지</summary>
