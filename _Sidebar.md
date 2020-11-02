@@ -28,6 +28,12 @@
 
 </details>
 
+<details><summary> 2주차 Daily Scrum</summary>
+
+- [201102-scrum](https://github.com/boostcamp-2020/IssueTracker-06/wiki/201102-scrum)
+
+</details>
+
 <details><summary> 1주차 개발 일지</summary>
 
 - [201026-개발 일지](https://github.com/boostcamp-2020/IssueTracker-06/wiki/201026-%EA%B0%9C%EB%B0%9C-%EC%9D%BC%EC%A7%80)
