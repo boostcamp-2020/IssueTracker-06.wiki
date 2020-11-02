@@ -48,6 +48,12 @@
 
 </details>
 
+<details><summary> 2주차 개발 일지</summary>
+
+- [201102-개발 일지](https://github.com/boostcamp-2020/IssueTracker-06/wiki/201102-%EA%B0%9C%EB%B0%9C-%EC%9D%BC%EC%A7%80)
+
+</details>
+
 <details><summary> 주차별 피어세션 </summary>
 
 - [1주차 피어세션](https://github.com/boostcamp-2020/IssueTracker-06/wiki/1%EC%A3%BC%EC%B0%A8-%ED%94%BC%EC%96%B4%EC%84%B8%EC%85%98)
