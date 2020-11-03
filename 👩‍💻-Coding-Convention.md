@@ -65,8 +65,17 @@ module.exports = {
 - [스타일쉐어 스타일 가이드](https://github.com/StyleShare/swift-style-guide)
 
 ### 변수 순서 
+IBOutlet
+일반 변수
+lazy, 연산 프로퍼티
 
 ### 함수 순서
+override
+internal
+private - 호출 순서
+IBAction
 
 ### 기타 코딩 규칙
 - self는 필요할 때만 사용
+- button IBAction 이름 : ~ButtonTouched
+- 상수 관련 enum은 해당 클래스 맨 아래에
