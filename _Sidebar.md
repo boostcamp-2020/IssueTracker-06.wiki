@@ -55,6 +55,7 @@
 <details><summary> 2주차 개발 일지</summary>
 
 - [201102-개발 일지](https://github.com/boostcamp-2020/IssueTracker-06/wiki/201102-%EA%B0%9C%EB%B0%9C-%EC%9D%BC%EC%A7%80)
+- [201102-개발 일지](https://github.com/boostcamp-2020/IssueTracker-06/wiki/201103-%EA%B0%9C%EB%B0%9C-%EC%9D%BC%EC%A7%80)
 
 </details>
 
