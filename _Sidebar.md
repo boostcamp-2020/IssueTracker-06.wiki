@@ -38,6 +38,8 @@
 
 - [201105-scrum](https://github.com/boostcamp-2020/IssueTracker-06/wiki/201105-scrum)
 
+- [201106-scrum](https://github.com/boostcamp-2020/IssueTracker-06/wiki/201106-scrum)
+
 </details>
 
 <details><summary> 1주차 개발 일지</summary>
