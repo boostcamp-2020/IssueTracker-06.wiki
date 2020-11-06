@@ -67,6 +67,8 @@
 
 - [1주차 피어세션](https://github.com/boostcamp-2020/IssueTracker-06/wiki/1%EC%A3%BC%EC%B0%A8-%ED%94%BC%EC%96%B4%EC%84%B8%EC%85%98)
 
+- [2주차 피어세션](https://github.com/boostcamp-2020/IssueTracker-06/wiki/2%EC%A3%BC%EC%B0%A8-%ED%94%BC%EC%96%B4%EC%84%B8%EC%85%98)
+
 </details>
 
 <details><summary> 주차별 회고 </summary>
