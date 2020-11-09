@@ -44,7 +44,8 @@
 
 <details><summary> 3주차 Daily Scrum</summary>
 
-- [201109-scrum](_)
+- [201109-scrum](https://github.com/boostcamp-2020/IssueTracker-06/wiki/201109-scrum)
+
 </details>
 
 <details><summary> 1주차 개발 일지</summary>
