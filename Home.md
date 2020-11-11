@@ -21,5 +21,5 @@
 | ----- |:------:| ------ | ------ |:------:| ------ |:------:|
 |       | [26](https://github.com/boostcamp-2020/IssueTracker-06/wiki/201026-scrum) | [27](https://github.com/boostcamp-2020/IssueTracker-06/wiki/201027-scrum) | [28](https://github.com/boostcamp-2020/IssueTracker-06/wiki/201028-scrum) | [29](https://github.com/boostcamp-2020/IssueTracker-06/wiki/201029-scrum) | [30](https://github.com/boostcamp-2020/IssueTracker-06/wiki/201030-scrum) | [31]() |
 | [1]() | [2](https://github.com/boostcamp-2020/IssueTracker-06/wiki/201102-scrum)  | [3](https://github.com/boostcamp-2020/IssueTracker-06/wiki/201103-scrum)  | [4](https://github.com/boostcamp-2020/IssueTracker-06/wiki/201104-scrum)  | [5](https://github.com/boostcamp-2020/IssueTracker-06/wiki/201105-scrum)  | [6](https://github.com/boostcamp-2020/IssueTracker-06/wiki/201106-scrum)  | [7]()  |
-| [8]() | [9](https://github.com/boostcamp-2020/IssueTracker-06/wiki/201109-scrum)  | [10](https://github.com/boostcamp-2020/IssueTracker-06/wiki/201110-scrum) | [11]() | [12]() |        |        |
+| [8]() | [9](https://github.com/boostcamp-2020/IssueTracker-06/wiki/201109-scrum)  | [10](https://github.com/boostcamp-2020/IssueTracker-06/wiki/201110-scrum) | [11](https://github.com/boostcamp-2020/IssueTracker-06/wiki/201111-scrum) | [12]() |        |        |
 
